@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Research project preview">
+  <rect width="1200" height="675" fill="#07111f"/>
+  <g fill="none" stroke="#22354f" stroke-width="2">
+    <path d="M160 520 H1040"/>
+    <path d="M220 120 V560"/>
+    <path d="M220 440 H1000"/>
+    <path d="M220 360 H1000"/>
+    <path d="M220 280 H1000"/>
+    <path d="M220 200 H1000"/>
+  </g>
+  <path d="M240 430 C330 390 354 260 450 294 C535 324 555 170 660 206 C758 240 772 360 870 288 C930 244 970 230 1010 210" fill="none" stroke="#22d3ee" stroke-width="10" stroke-linecap="round"/>
+  <path d="M240 475 C330 455 380 400 470 420 C575 444 600 330 692 350 C780 370 804 430 900 392 C950 372 985 340 1010 320" fill="none" stroke="#f59e0b" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="660" cy="206" r="14" fill="#22d3ee"/>
+  <circle cx="692" cy="350" r="14" fill="#f59e0b"/>
+  <rect x="760" y="108" width="260" height="74" rx="12" fill="#0b1627" stroke="#22354f"/>
+  <rect x="790" y="134" width="90" height="14" rx="7" fill="#22d3ee"/>
+  <rect x="902" y="134" width="74" height="14" rx="7" fill="#f59e0b"/>
+</svg>

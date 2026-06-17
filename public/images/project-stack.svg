@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Full stack web app project preview">
+  <rect width="1200" height="675" fill="#07111f"/>
+  <rect x="140" y="96" width="920" height="500" rx="24" fill="#0b1627" stroke="#22354f" stroke-width="2"/>
+  <rect x="140" y="96" width="920" height="72" rx="24" fill="#111d2d"/>
+  <circle cx="190" cy="132" r="10" fill="#f59e0b"/>
+  <circle cx="224" cy="132" r="10" fill="#22d3ee"/>
+  <circle cx="258" cy="132" r="10" fill="#94a3b8"/>
+  <rect x="190" y="220" width="220" height="300" rx="12" fill="#0f2336"/>
+  <rect x="452" y="220" width="250" height="130" rx="12" fill="#10283c"/>
+  <rect x="740" y="220" width="250" height="130" rx="12" fill="#10283c"/>
+  <rect x="452" y="390" width="538" height="130" rx="12" fill="#0f2336"/>
+  <path d="M488 466 L552 420 L628 458 L694 408 L780 454 L910 402" fill="none" stroke="#22d3ee" stroke-width="10" stroke-linecap="round"/>
+  <rect x="226" y="262" width="148" height="18" rx="9" fill="#22d3ee"/>
+  <rect x="226" y="310" width="110" height="18" rx="9" fill="#64748b"/>
+  <rect x="226" y="358" width="136" height="18" rx="9" fill="#64748b"/>
+</svg>

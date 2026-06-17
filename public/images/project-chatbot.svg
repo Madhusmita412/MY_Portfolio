@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="AI chatbot project preview">
+  <rect width="1200" height="675" fill="#07111f"/>
+  <rect x="192" y="120" width="816" height="435" rx="28" fill="#0b1627" stroke="#22354f" stroke-width="2"/>
+  <rect x="252" y="190" width="390" height="72" rx="16" fill="#0f2336"/>
+  <rect x="558" y="300" width="390" height="72" rx="16" fill="#123149"/>
+  <rect x="252" y="410" width="500" height="72" rx="16" fill="#0f2336"/>
+  <circle cx="310" cy="226" r="18" fill="#22d3ee"/>
+  <circle cx="890" cy="336" r="18" fill="#f59e0b"/>
+  <circle cx="310" cy="446" r="18" fill="#22d3ee"/>
+  <rect x="352" y="214" width="214" height="14" rx="7" fill="#cbd5e1"/>
+  <rect x="352" y="238" width="158" height="14" rx="7" fill="#64748b"/>
+  <rect x="616" y="324" width="260" height="14" rx="7" fill="#dbeafe"/>
+  <rect x="352" y="434" width="320" height="14" rx="7" fill="#cbd5e1"/>
+  <rect x="352" y="458" width="220" height="14" rx="7" fill="#64748b"/>
+</svg>

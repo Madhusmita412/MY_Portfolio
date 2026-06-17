@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Brain tumor segmentation project preview">
+  <rect width="1200" height="675" fill="#07111f"/>
+  <path d="M0 540 C240 430 360 625 600 510 C810 410 960 455 1200 340 L1200 675 L0 675 Z" fill="#0f2336"/>
+  <circle cx="342" cy="224" r="128" fill="#112a40" stroke="#22d3ee" stroke-opacity=".55" stroke-width="3"/>
+  <path d="M297 200c-32 8-55 36-55 70 0 42 34 76 76 76h89c46 0 84-38 84-84 0-43-32-78-73-83-17-38-55-64-99-64-58 0-106 46-109 104" fill="none" stroke="#dbeafe" stroke-width="14" stroke-linecap="round"/>
+  <path d="M366 252c34-18 78-6 98 27" fill="none" stroke="#f59e0b" stroke-width="13" stroke-linecap="round"/>
+  <rect x="612" y="160" width="370" height="48" rx="8" fill="#0b1627" stroke="#22354f"/>
+  <rect x="612" y="240" width="460" height="48" rx="8" fill="#0b1627" stroke="#22354f"/>
+  <rect x="612" y="320" width="310" height="48" rx="8" fill="#0b1627" stroke="#22354f"/>
+  <rect x="612" y="420" width="210" height="16" rx="8" fill="#22d3ee"/>
+  <rect x="612" y="452" width="310" height="16" rx="8" fill="#f59e0b"/>
+  <rect x="612" y="484" width="260" height="16" rx="8" fill="#64748b"/>
+</svg>

@@ -12,8 +12,8 @@ export function GithubStats() {
       <div className="container">
         <SectionHeading
           eyebrow="GitHub"
-          title="Engineering activity and language footprint."
-          description="Set NEXT_PUBLIC_GITHUB_USERNAME in production to render live contribution cards for the correct profile."
+          title="My live GitHub activity and language footprint."
+          description={`Public repository statistics and contribution activity for @${username}, updated directly from GitHub.`}
         />
         <div className="grid gap-5 lg:grid-cols-2">
           <Card className="p-5">

@@ -23,8 +23,8 @@ export function Projects() {
       <div className="container">
         <SectionHeading
           eyebrow="Projects"
-          title="Case studies with measurable engineering outcomes."
-          description="Each project card highlights the problem space, architecture choices, technical constraints, and results."
+          title="Products built around real-world problems."
+          description="A selection of hackathon, full-stack, and AI projects, followed by additional engineering work."
         />
         <Tabs value={filter} onValueChange={setFilter} className="mx-auto mb-8 flex justify-center">
           <TabsList className="flex-wrap">
@@ -46,9 +46,12 @@ export function Projects() {
                   <div className="p-6">
                     <div className="mb-4 flex items-center gap-3">
                       <project.icon className="h-6 w-6 text-primary" />
-                      <div>
+                      <div className="min-w-0">
                         <h3 className="text-xl font-semibold">{project.title}</h3>
-                        <p className="text-sm text-muted-foreground">{project.category}</p>
+                        <p className="text-sm text-muted-foreground">
+                          {project.featured ? "Featured · " : "Additional · "}
+                          {project.category}
+                        </p>
                       </div>
                     </div>
                     <p className="text-sm leading-7 text-muted-foreground">{project.description}</p>
@@ -61,16 +64,20 @@ export function Projects() {
                       <DialogTrigger asChild>
                         <Button variant="secondary">Case Study</Button>
                       </DialogTrigger>
-                      <Button asChild variant="outline">
-                        <a href={project.github} target="_blank" rel="noreferrer">
-                          <Github className="h-4 w-4" /> GitHub
-                        </a>
-                      </Button>
-                      <Button asChild variant="ghost">
-                        <a href={project.demo}>
-                          <ExternalLink className="h-4 w-4" /> Demo
-                        </a>
-                      </Button>
+                      {project.github ? (
+                        <Button asChild variant="outline">
+                          <a href={project.github} target="_blank" rel="noreferrer">
+                            <Github className="h-4 w-4" /> GitHub
+                          </a>
+                        </Button>
+                      ) : null}
+                      {project.demo ? (
+                        <Button asChild variant="ghost">
+                          <a href={project.demo} target="_blank" rel="noreferrer">
+                            <ExternalLink className="h-4 w-4" /> Demo
+                          </a>
+                        </Button>
+                      ) : null}
                     </div>
                   </div>
                 </Card>
@@ -94,8 +101,8 @@ export function Projects() {
                         <p className="mt-2 text-sm leading-7 text-muted-foreground">{project.challenge}</p>
                       </div>
                       <div className="rounded-lg border p-4">
-                        <h4 className="font-semibold">Metrics</h4>
-                        <p className="mt-2 text-sm leading-7 text-muted-foreground">{project.metrics}</p>
+                        <h4 className="font-semibold">Outcome</h4>
+                        <p className="mt-2 text-sm leading-7 text-muted-foreground">{project.outcome}</p>
                       </div>
                     </div>
                   </div>

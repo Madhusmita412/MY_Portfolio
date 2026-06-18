@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Costra expense management platform</title>
+  <desc id="desc">A financial dashboard showing expenses, approvals, and spending analytics.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#111827"/>
+      <stop offset="1" stop-color="#3f1d2e"/>
+    </linearGradient>
+    <linearGradient id="chart" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#fb7185"/>
+      <stop offset="1" stop-color="#fbbf24"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1090" cy="570" r="230" fill="#fb7185" opacity=".06"/>
+  <rect x="90" y="75" width="1020" height="525" rx="30" fill="#161b2b" stroke="#fb7185" stroke-opacity=".28"/>
+  <g fill="#222a3d">
+    <rect x="135" y="135" width="280" height="130" rx="20"/>
+    <rect x="445" y="135" width="280" height="130" rx="20"/>
+    <rect x="755" y="135" width="310" height="130" rx="20"/>
+  </g>
+  <rect x="135" y="300" width="590" height="245" rx="20" fill="#222a3d"/>
+  <rect x="755" y="300" width="310" height="245" rx="20" fill="#222a3d"/>
+  <path d="M180 488c65-58 101-36 153-87 52-51 94 18 150-31 57-50 104-24 192-85" fill="none" stroke="url(#chart)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M812 362h196M812 412h196M812 462h196" stroke="#475569" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="826" cy="362" r="10" fill="#4ade80"/>
+  <circle cx="826" cy="412" r="10" fill="#fbbf24"/>
+  <circle cx="826" cy="462" r="10" fill="#fb7185"/>
+  <g fill="#f1f5f9" font-family="Arial, sans-serif">
+    <text x="135" y="116" font-size="22" font-weight="700">COSTRA</text>
+    <text x="165" y="180" font-size="17">TOTAL EXPENSES</text>
+    <text x="165" y="227" font-size="34" font-weight="700">$24,820</text>
+    <text x="475" y="180" font-size="17">PENDING</text>
+    <text x="475" y="227" font-size="34" font-weight="700">12 approvals</text>
+    <text x="785" y="180" font-size="17">BUDGET STATUS</text>
+    <text x="785" y="227" font-size="34" font-weight="700">On track</text>
+    <text x="165" y="340" font-size="19">Spending overview</text>
+    <text x="785" y="340" font-size="19">Approval queue</text>
+  </g>
+</svg>

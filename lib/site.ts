@@ -17,13 +17,14 @@ import {
   Trophy,
   Wrench
 } from "lucide-react";
+import type { Project } from "@/types/project";
 
 export const siteConfig = {
   name: process.env.NEXT_PUBLIC_OWNER_NAME || "Madhusmita Choudhary",
   title: "AI/ML Engineer, Full Stack Developer & Research Engineer",
   url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
-  email: process.env.CONTACT_EMAIL || "hello@example.com",
-  githubUsername: process.env.NEXT_PUBLIC_GITHUB_USERNAME || "madhu",
+  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "madhusmitachoudhary759@gmail.com",
+  githubUsername: process.env.NEXT_PUBLIC_GITHUB_USERNAME || "Madhusmita412",
   description:
     "Professional developer portfolio for an AI/ML engineer, full stack developer, and research engineer building reliable intelligent systems."
 };
@@ -37,7 +38,7 @@ export const navItems = [
 ];
 
 export const socials = [
-  { label: "GitHub", href: "https://github.com/", icon: Github },
+  { label: "GitHub", href: `https://github.com/${siteConfig.githubUsername}`, icon: Github },
   { label: "LinkedIn", href: "https://linkedin.com/", icon: Linkedin },
   { label: "Email", href: `mailto:${siteConfig.email}`, icon: Mail }
 ];
@@ -111,93 +112,144 @@ export const skills = [
   }
 ];
 
-export const projects = [
+export const projects: Project[] = [
+  {
+    title: "Krushi Scan",
+    category: "AI/ML",
+    featured: true,
+    icon: BrainCircuit,
+    image: "/images/project-krushi.svg",
+    description:
+      "A responsive agriculture dashboard combining live field telemetry with AI-assisted crop disease detection.",
+    stack: ["Next.js 14", "TypeScript", "Tailwind CSS", "Recharts"],
+    features: ["IoT sensor visualizations", "Crop image upload", "Confidence scoring", "Responsive dashboard"],
+    challenge: "Presented soil moisture, temperature, humidity, and disease insights in one clear interface.",
+    outcome: "Improved UI performance by over 30% and achieved 85–90% crop disease prediction accuracy.",
+    github: "https://github.com/Madhusmita412/krushi"
+  },
+  {
+    title: "Wellnest",
+    category: "AI/ML",
+    featured: true,
+    icon: Bot,
+    image: "/images/project-wellnest.svg",
+    description:
+      "A secure mental health support platform with AI assistance, emotion-aware features, and personal wellness tracking.",
+    stack: ["JavaScript", "Python", "HTML", "CSS", "REST APIs"],
+    features: ["AI chatbot", "Facial emotion recognition", "Journaling and mood insights", "Sleep tracking and daily check-ins"],
+    challenge: "Brought multiple sensitive wellness tools into a cohesive, supportive user experience.",
+    outcome: "Delivered a full-stack experience connecting personalized check-ins with AI-assisted support.",
+    github: "https://github.com/Madhusmita412/WELLNEST"
+  },
+  {
+    title: "Planexa",
+    category: "Full Stack",
+    featured: true,
+    icon: Globe2,
+    image: "/images/project-planexa.svg",
+    description:
+      "A project management application designed for structured team collaboration, time tracking, and administrative oversight.",
+    stack: ["TypeScript", "React", "Node.js", "MySQL"],
+    features: ["Timesheet tracking", "Role-based collaboration", "Admin approval workflows", "Project dashboards"],
+    challenge: "Modeled permissions and approval states without making everyday project work cumbersome.",
+    outcome: "Created a centralized workflow for teams, timesheets, projects, and administrative approvals.",
+    github: "https://github.com/Madhusmita412/PLANEXA"
+  },
+  {
+    title: "Costra",
+    category: "Full Stack",
+    featured: true,
+    icon: Database,
+    image: "/images/project-costra.svg",
+    description:
+      "An expense management platform for secure financial operations and structured, multi-level approvals.",
+    stack: ["React", "Node.js", "Express", "MySQL"],
+    features: ["Expense submission", "Multi-level approvals", "Secure backend services", "Financial workflow tracking"],
+    challenge: "Kept approval logic reliable and traceable across multiple authorization levels.",
+    outcome: "Built a scalable foundation for controlled expense review and financial operations.",
+    github: "https://github.com/Madhusmita412/COSTRA"
+  },
   {
     title: "Brain Tumor Segmentation",
     category: "AI/ML",
+    featured: false,
     icon: BrainCircuit,
     image: "/images/project-brain.svg",
     description:
-      "Medical imaging pipeline for tumor region segmentation with reproducible training, inference, and evaluation workflows.",
+      "A medical imaging workflow for segmenting tumor regions and presenting model outputs for review.",
     stack: ["Python", "PyTorch", "U-Net", "MONAI", "OpenCV"],
-    features: ["DICOM preprocessing", "Dice/IoU tracking", "Explainable overlays", "Batch inference"],
-    challenge: "Balanced segmentation accuracy with transparent clinical review outputs.",
-    metrics: "Improved validation Dice by 18% over baseline experiments.",
-    github: "https://github.com/",
-    demo: "#"
+    features: ["Image preprocessing", "Dice and IoU evaluation", "Segmentation overlays", "Batch inference"],
+    challenge: "Balanced model evaluation with outputs that remain easy to inspect.",
+    outcome: "Established a reproducible pipeline for training, evaluation, and visual review."
   },
   {
-    title: "Full Stack Web App",
-    category: "Full Stack",
-    icon: Globe2,
-    image: "/images/project-stack.svg",
-    description:
-      "End-to-end SaaS application with authenticated dashboards, secure APIs, analytics, and automated deployment.",
-    stack: ["Next.js", "TypeScript", "Postgres", "Tailwind", "Vercel"],
-    features: ["Role-based access", "Server actions", "Realtime UX", "Audit-ready forms"],
-    challenge: "Kept the interface fast while moving complex workflow logic to the server.",
-    metrics: "Sub-1.5s LCP on production pages after image and route optimization.",
-    github: "https://github.com/",
-    demo: "#"
-  },
-  {
-    title: "AI Chatbot",
+    title: "Knowledge Base Assistant",
     category: "AI/ML",
+    featured: false,
     icon: Bot,
     image: "/images/project-chatbot.svg",
     description:
-      "Retrieval-augmented assistant that answers domain questions from private knowledge bases with source-aware responses.",
-    stack: ["LLMs", "RAG", "Vector DB", "FastAPI", "Next.js"],
-    features: ["Document ingestion", "Semantic search", "Streaming responses", "Safety filters"],
-    challenge: "Reduced hallucinations by grounding responses in indexed source chunks.",
-    metrics: "Cut average support response drafting time by 42% in internal testing.",
-    github: "https://github.com/",
-    demo: "#"
+      "A retrieval-augmented assistant for answering questions from a private collection of documents.",
+    stack: ["LLMs", "RAG", "Vector Search", "FastAPI", "Next.js"],
+    features: ["Document ingestion", "Semantic retrieval", "Streaming responses", "Source-aware answers"],
+    challenge: "Grounded generated responses in retrieved context to make answers more dependable.",
+    outcome: "Created an end-to-end prototype for searchable, conversational document access."
   },
   {
-    title: "Research Project",
+    title: "Experiment Tracker",
     category: "Research",
+    featured: false,
     icon: FlaskConical,
     image: "/images/project-research.svg",
     description:
-      "Experimental research toolkit for comparing model variants, tracking runs, and communicating results clearly.",
+      "A lightweight research toolkit for comparing model variants, tracking runs, and communicating findings.",
     stack: ["Python", "Jupyter", "Pandas", "MLflow", "LaTeX"],
     features: ["Ablation studies", "Experiment registry", "Statistical reports", "Paper-ready plots"],
     challenge: "Made iterative research reproducible without slowing down exploration.",
-    metrics: "Standardized experiment logs across 30+ model runs.",
-    github: "https://github.com/",
-    demo: "#"
+    outcome: "Standardized experiment records and made comparisons easier to reproduce."
   }
 ];
 
 export const timeline = [
   {
-    title: "AI/ML Research",
-    org: "Academic & Independent Research",
+    title: "Frontend & Full-Stack Developer",
+    org: "Academic and Hackathon Projects",
     period: "2025 - Present",
-    icon: FlaskConical,
-    points: ["Built deep learning experiments for vision tasks", "Documented findings with reproducible notebooks"]
-  },
-  {
-    title: "Full Stack Development",
-    org: "Freelance / Product Builds",
-    period: "2024 - Present",
     icon: Code2,
-    points: ["Delivered responsive dashboards and API-backed products", "Focused on accessible UI and secure backend flows"]
+    points: [
+      "Built responsive applications including Krushi Scan, Planexa, Wellnest, and Costra using React, Next.js, TypeScript, Node.js, and MySQL",
+      "Developed dashboards, role-based workflows, REST API integrations, and data-driven interfaces with a focus on usability"
+    ]
   },
   {
-    title: "Technical Leadership",
-    org: "Projects & Communities",
-    period: "2023 - Present",
+    title: "AI-Integrated Application Developer",
+    org: "Krushi Scan and Wellnest",
+    period: "2025 - Present",
+    icon: BrainCircuit,
+    points: [
+      "Integrated crop disease detection with image upload and confidence scoring, achieving 85–90% prediction accuracy",
+      "Created AI chatbot and facial emotion recognition features for a mental health support application"
+    ]
+  },
+  {
+    title: "Hackathon Finalist & Team Collaborator",
+    org: "National and University-Level Competitions",
+    period: "2025 - 2026",
     icon: Trophy,
-    points: ["Led project planning and review cycles", "Mentored peers on Git, TypeScript, and model evaluation"]
+    points: [
+      "Reached finalist stages at Inceptrix 1.0, IIT Gandhinagar ODOO Hackathon, and the AVM-IIITM Hackathon",
+      "Selected for the Smart India Hackathon 2025 college-level final round and collaborated under tight development timelines"
+    ]
   },
   {
-    title: "Computer Science Foundation",
-    org: "Education",
-    period: "Ongoing",
+    title: "B.Tech in Computer Science & Engineering",
+    org: "JAIN (Deemed-to-be University), Bengaluru",
+    period: "2024 - 2028",
     icon: GraduationCap,
-    points: ["Strengthened algorithms, systems, and software engineering fundamentals", "Applied theory through production-style projects"]
+    points: [
+      "Maintaining a 9.33 GPA while building foundations in software engineering, databases, algorithms, and computer networks",
+      "Expected to graduate in June 2028"
+    ]
   }
 ];
 

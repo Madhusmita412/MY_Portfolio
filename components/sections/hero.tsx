@@ -21,7 +21,7 @@ export function Hero() {
         className="object-cover opacity-40 dark:opacity-50"
       />
       <div className="absolute inset-0 bg-gradient-to-b from-background/55 via-background/76 to-background" />
-      <div className="container relative z-10 grid min-h-[calc(100vh-4rem)] items-center py-16">
+      <div className="container relative z-10 grid min-h-[calc(100vh-4rem)] items-center gap-12 py-16 lg:grid-cols-[1.2fr_0.8fr]">
         <motion.div
           initial={{ opacity: 0, y: 28 }}
           animate={{ opacity: 1, y: 0 }}
@@ -78,6 +78,27 @@ export function Hero() {
               ))}
             </div>
           </TooltipProvider>
+        </motion.div>
+        <motion.div
+          initial={{ opacity: 0, x: 40, scale: 0.96 }}
+          animate={{ opacity: 1, x: 0, scale: 1 }}
+          transition={{ duration: 0.8, delay: 0.15, ease: "easeOut" }}
+          className="relative mx-auto w-full max-w-sm lg:max-w-md"
+        >
+          <div className="absolute -inset-5 rounded-[2rem] bg-primary/15 blur-3xl" />
+          <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] border border-primary/30 bg-background/60 p-2 shadow-2xl shadow-primary/10">
+            <div className="relative h-full overflow-hidden rounded-[1.55rem]">
+              <Image
+                src="/images/hero-portrait.jpg"
+                alt="Madhusmita Choudhary"
+                fill
+                priority
+                sizes="(min-width: 1024px) 36vw, 90vw"
+                className="object-cover object-[center_38%]"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-background/35 via-transparent to-transparent" />
+            </div>
+          </div>
         </motion.div>
         <a href="#about" className="absolute bottom-8 left-1/2 hidden -translate-x-1/2 text-muted-foreground md:block" aria-label="Scroll to about section">
           <ArrowDown className="h-6 w-6 animate-bounce" />

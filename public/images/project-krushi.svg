@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Krushi Scan agriculture dashboard</title>
+  <desc id="desc">A stylized crop monitoring dashboard with field data and plant analysis.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#052e2b"/>
+      <stop offset="1" stop-color="#123c22"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#22c55e"/>
+      <stop offset="1" stop-color="#a3e635"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1045" cy="90" r="210" fill="#84cc16" opacity=".08"/>
+  <rect x="95" y="78" width="1010" height="519" rx="28" fill="#071d19" stroke="#34d399" stroke-opacity=".3"/>
+  <rect x="135" y="125" width="600" height="420" rx="22" fill="#0d2922"/>
+  <path d="M385 456c-8-118 34-205 124-260-2 107-40 194-124 260Z" fill="url(#leaf)"/>
+  <path d="M384 456c-10-96-66-162-169-196 20 99 76 164 169 196Z" fill="#16a34a"/>
+  <path d="M385 460c20-99 58-176 115-232M383 458c-35-78-82-132-142-166" fill="none" stroke="#dcfce7" stroke-width="7" stroke-linecap="round" opacity=".75"/>
+  <rect x="775" y="125" width="285" height="115" rx="18" fill="#12382c"/>
+  <rect x="775" y="260" width="285" height="115" rx="18" fill="#12382c"/>
+  <rect x="775" y="395" width="285" height="150" rx="18" fill="#12382c"/>
+  <path d="M816 333c36-39 68 6 101-30s65 6 103-17" fill="none" stroke="#38bdf8" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="831" cy="182" r="25" fill="#fbbf24"/>
+  <path d="M811 493h32v24h-32zm52-39h32v63h-32zm52 15h32v48h-32zm52-56h32v104h-32z" fill="#4ade80"/>
+  <g fill="#d1fae5" font-family="Arial, sans-serif">
+    <text x="145" y="112" font-size="22" font-weight="700">KRUSHI SCAN</text>
+    <text x="870" y="177" font-size="18">Field health</text>
+    <text x="870" y="205" font-size="28" font-weight="700">Optimal</text>
+  </g>
+</svg>

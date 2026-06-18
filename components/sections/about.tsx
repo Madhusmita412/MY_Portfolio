@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Brain, GraduationCap, Route, Sparkles } from "lucide-react";
 import { MotionDiv, MotionSection } from "@/components/motion";
 import { SectionHeading } from "@/components/section-heading";
@@ -16,20 +17,20 @@ export function About() {
       <div className="container">
         <SectionHeading
           eyebrow="About"
-          title="A builder at the intersection of AI research and product engineering."
-          description="I care about the full path from idea to shipped system: modeling, interfaces, backend reliability, performance, and the story a product tells through its details."
+          title="A developer passionate about technology, creativity, and innovation."
+          description="I enjoy transforming ideas into meaningful digital experiences through software development, thoughtful design, and problem solving. From building web applications to creating intuitive user experiences, I love turning complex challenges into simple and effective solutions."
         />
         <div className="grid gap-6 lg:grid-cols-[0.9fr_1.1fr]">
           <Card className="glass overflow-hidden p-6">
             <div className="aspect-square rounded-lg border bg-gradient-to-br from-primary/25 via-secondary to-accent/20 p-1">
-              <div className="grid h-full place-items-center rounded-md bg-background/85 text-center">
-                <div>
-                  <div className="mx-auto mb-5 grid h-24 w-24 place-items-center rounded-full border border-primary/30 bg-primary/10 text-4xl font-semibold text-primary">
-                    MC
-                  </div>
-                  <p className="font-medium">Professional profile image</p>
-                  <p className="mt-2 text-sm text-muted-foreground">Replace with a production headshot when ready.</p>
-                </div>
+              <div className="relative h-full overflow-hidden rounded-md bg-background/85">
+                <Image
+                  src="/images/profile-photo.png"
+                  alt="Madhusmita Choudhary"
+                  fill
+                  sizes="(min-width: 1024px) 40vw, 100vw"
+                  className="object-cover object-center"
+                />
               </div>
             </div>
           </Card>

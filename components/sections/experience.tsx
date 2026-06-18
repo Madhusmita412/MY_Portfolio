@@ -8,8 +8,8 @@ export function Experience() {
       <div className="container">
         <SectionHeading
           eyebrow="Experience"
-          title="A timeline of research, product work, and leadership."
-          description="Structured around practical contributions: internships, freelance builds, research, leadership, and achievements."
+          title="Hands-on experience built through products, teamwork, and competition."
+          description="My experience comes from developing full-stack and AI-assisted applications, collaborating in hackathons, and applying computer science concepts to practical problems."
         />
         <div className="mx-auto max-w-3xl">
           {timeline.map((item, index) => (

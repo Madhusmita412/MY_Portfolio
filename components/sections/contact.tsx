@@ -1,6 +1,6 @@
 "use client";
 
-import { Loader2, Mail, Send } from "lucide-react";
+import { CheckCircle2, ExternalLink, Loader2, Mail, Send } from "lucide-react";
 import { useState } from "react";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
@@ -11,10 +11,12 @@ import { SectionHeading } from "@/components/section-heading";
 
 export function Contact() {
   const [loading, setLoading] = useState(false);
+  const [sent, setSent] = useState(false);
 
   async function submit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
     setLoading(true);
+    setSent(false);
     const form = event.currentTarget;
     const formData = new FormData(form);
 
@@ -36,6 +38,7 @@ export function Contact() {
 
       if (!response.ok) throw new Error(data.error || "Could not send message.");
       toast.success("Message sent. I will get back to you soon.");
+      setSent(true);
       form.reset();
     } catch (error) {
       toast.error(error instanceof Error ? error.message : "Something went wrong.");
@@ -73,10 +76,22 @@ export function Contact() {
               </div>
               <Input name="subject" placeholder="Subject" required minLength={4} />
               <Textarea name="message" placeholder="Tell me about the opportunity, project, or question..." required minLength={20} />
-              <Button type="submit" disabled={loading} size="lg">
-                {loading ? <Loader2 className="h-4 w-4 animate-spin" /> : <Send className="h-4 w-4" />}
-                Send Message
+              <Button type="submit" disabled={loading} size="lg" className={sent ? "bg-emerald-500 text-white hover:bg-emerald-500" : ""}>
+                {loading ? (
+                  <Loader2 className="h-4 w-4 animate-spin" />
+                ) : sent ? (
+                  <CheckCircle2 className="h-4 w-4" />
+                ) : (
+                  <Send className="h-4 w-4" />
+                )}
+                {loading ? "Sending…" : sent ? "Message Sent" : "Send Message"}
               </Button>
+              <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-muted-foreground">
+                <span>Your details are used only to reply to this message.</span>
+                <a href="mailto:madhusmitachoudhary759@gmail.com" className="inline-flex items-center gap-1 text-primary hover:underline">
+                  Email directly <ExternalLink className="h-3 w-3" />
+                </a>
+              </div>
             </form>
           </Card>
         </div>

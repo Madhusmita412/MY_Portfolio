@@ -28,6 +28,7 @@ export async function POST(request: Request) {
 
   const apiKey = process.env.RESEND_API_KEY;
   const to = process.env.CONTACT_EMAIL;
+  const from = process.env.RESEND_FROM_EMAIL || "Portfolio Contact <onboarding@resend.dev>";
 
   if (!apiKey || !to) {
     return NextResponse.json({ error: "Email service is not configured." }, { status: 500 });
@@ -36,16 +37,25 @@ export async function POST(request: Request) {
   const resend = new Resend(apiKey);
 
   try {
-    await resend.emails.send({
-      from: "Portfolio Contact <onboarding@resend.dev>",
+    const { data, error } = await resend.emails.send({
+      from,
       to,
       replyTo: parsed.data.email,
       subject: `Portfolio inquiry: ${parsed.data.subject}`,
       html: contactEmailTemplate(parsed.data)
     });
 
-    return NextResponse.json({ ok: true });
-  } catch {
+    if (error) {
+      console.error("Resend delivery error:", error.name, error.message);
+      return NextResponse.json(
+        { error: "Your message could not be delivered. Please use the direct email link instead." },
+        { status: 502 }
+      );
+    }
+
+    return NextResponse.json({ ok: true, messageId: data?.id });
+  } catch (error) {
+    console.error("Contact delivery failure:", error);
     return NextResponse.json({ error: "Could not send your message right now." }, { status: 500 });
   }
 }

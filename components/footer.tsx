@@ -1,4 +1,5 @@
 import { navItems, siteConfig, socials } from "@/lib/site";
+import { cn } from "@/lib/utils";
 
 export function Footer() {
   return (
@@ -6,7 +7,6 @@ export function Footer() {
       <div className="container grid gap-8 md:grid-cols-3">
         <div>
           <p className="font-semibold">{siteConfig.name}</p>
-          <p className="mt-3 text-sm text-muted-foreground">Built with Next.js 15, TypeScript, Tailwind CSS, Framer Motion, shadcn/ui, Lucide, and Resend.</p>
         </div>
         <div className="flex flex-wrap gap-3 md:justify-center">
           {navItems.map((item) => (
@@ -17,7 +17,17 @@ export function Footer() {
         </div>
         <div className="flex gap-3 md:justify-end">
           {socials.map((social) => (
-            <a key={social.label} href={social.href} aria-label={social.label} className="grid h-10 w-10 place-items-center rounded-md border hover:text-primary">
+            <a
+              key={social.label}
+              href={social.href}
+              target={social.href.startsWith("mailto:") ? undefined : "_blank"}
+              rel="noreferrer"
+              aria-label={social.label}
+              className={cn(
+                "grid h-11 w-11 place-items-center rounded-xl border transition duration-300 hover:-translate-y-1 hover:shadow-lg",
+                social.className
+              )}
+            >
               <social.icon className="h-4 w-4" />
             </a>
           ))}

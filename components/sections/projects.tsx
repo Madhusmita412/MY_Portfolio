@@ -12,7 +12,7 @@ import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { SectionHeading } from "@/components/section-heading";
 import { projects } from "@/lib/site";
 
-const categories = ["All", "AI/ML", "Full Stack", "Research"];
+const categories = ["All", "AI/ML", "Full Stack"];
 
 export function Projects() {
   const [filter, setFilter] = useState("All");

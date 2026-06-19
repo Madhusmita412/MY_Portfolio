@@ -1,19 +1,22 @@
 import {
   Bot,
+  Braces,
   BrainCircuit,
+  Bug,
+  Cloud,
   Code2,
   Database,
-  FlaskConical,
+  FilePenLine,
   Github,
   Globe2,
   GraduationCap,
   Layers3,
   Linkedin,
   Mail,
+  Network,
+  Route,
   Server,
   ShieldCheck,
-  Sparkles,
-  Terminal,
   Trophy,
   Wrench
 } from "lucide-react";
@@ -38,9 +41,24 @@ export const navItems = [
 ];
 
 export const socials = [
-  { label: "GitHub", href: `https://github.com/${siteConfig.githubUsername}`, icon: Github },
-  { label: "LinkedIn", href: "https://linkedin.com/", icon: Linkedin },
-  { label: "Email", href: `mailto:${siteConfig.email}`, icon: Mail }
+  {
+    label: "GitHub",
+    href: `https://github.com/${siteConfig.githubUsername}`,
+    icon: Github,
+    className: "border-violet-400/30 bg-violet-500/10 text-violet-300 hover:border-violet-300 hover:bg-violet-500 hover:text-white hover:shadow-violet-500/25"
+  },
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/in/madhusmita-choudhary",
+    icon: Linkedin,
+    className: "border-sky-400/30 bg-sky-500/10 text-sky-300 hover:border-sky-300 hover:bg-sky-500 hover:text-white hover:shadow-sky-500/25"
+  },
+  {
+    label: "Email",
+    href: `mailto:${siteConfig.email}`,
+    icon: Mail,
+    className: "border-rose-400/30 bg-rose-500/10 text-rose-300 hover:border-rose-300 hover:bg-gradient-to-br hover:from-rose-500 hover:to-amber-400 hover:text-white hover:shadow-rose-500/25"
+  }
 ];
 
 export const skills = [
@@ -170,43 +188,43 @@ export const projects: Project[] = [
     github: "https://github.com/Madhusmita412/COSTRA"
   },
   {
-    title: "Brain Tumor Segmentation",
+    title: "ai-multi-hazard-monitoring",
     category: "AI/ML",
     featured: false,
-    icon: BrainCircuit,
-    image: "/images/project-brain.svg",
+    icon: ShieldCheck,
+    image: "/images/project-hazard.svg",
     description:
-      "A medical imaging workflow for segmenting tumor regions and presenting model outputs for review.",
-    stack: ["Python", "PyTorch", "U-Net", "MONAI", "OpenCV"],
-    features: ["Image preprocessing", "Dice and IoU evaluation", "Segmentation overlays", "Batch inference"],
-    challenge: "Balanced model evaluation with outputs that remain easy to inspect.",
-    outcome: "Established a reproducible pipeline for training, evaluation, and visual review."
+      "An AI-powered monitoring platform that detects multiple hazards and presents timely alerts through a unified dashboard.",
+    stack: ["Python", "AI/ML", "Computer Vision", "Real-time Alerts", "Dashboard"],
+    features: ["Multi-hazard detection", "Live monitoring", "Risk classification", "Emergency alerts"],
+    challenge: "Combined signals from different hazard types into one clear and responsive monitoring workflow.",
+    outcome: "Created a centralized system for faster hazard awareness and informed emergency response."
   },
   {
-    title: "Knowledge Base Assistant",
+    title: "CampusMapProject",
+    category: "Full Stack",
+    featured: false,
+    icon: Globe2,
+    image: "/images/project-campus-map.svg",
+    description:
+      "An interactive campus navigation application that helps students and visitors find buildings, services, and routes.",
+    stack: ["JavaScript", "HTML", "CSS", "Maps", "Responsive UI"],
+    features: ["Interactive campus map", "Location search", "Building information", "Route guidance"],
+    challenge: "Organized campus locations and navigation details into an interface that remains simple on any device.",
+    outcome: "Made campus discovery faster and more accessible for students, staff, and visitors."
+  },
+  {
+    title: "election voice assistance",
     category: "AI/ML",
     featured: false,
     icon: Bot,
-    image: "/images/project-chatbot.svg",
+    image: "/images/project-election-voice.svg",
     description:
-      "A retrieval-augmented assistant for answering questions from a private collection of documents.",
-    stack: ["LLMs", "RAG", "Vector Search", "FastAPI", "Next.js"],
-    features: ["Document ingestion", "Semantic retrieval", "Streaming responses", "Source-aware answers"],
-    challenge: "Grounded generated responses in retrieved context to make answers more dependable.",
-    outcome: "Created an end-to-end prototype for searchable, conversational document access."
-  },
-  {
-    title: "Experiment Tracker",
-    category: "Research",
-    featured: false,
-    icon: FlaskConical,
-    image: "/images/project-research.svg",
-    description:
-      "A lightweight research toolkit for comparing model variants, tracking runs, and communicating findings.",
-    stack: ["Python", "Jupyter", "Pandas", "MLflow", "LaTeX"],
-    features: ["Ablation studies", "Experiment registry", "Statistical reports", "Paper-ready plots"],
-    challenge: "Made iterative research reproducible without slowing down exploration.",
-    outcome: "Standardized experiment records and made comparisons easier to reproduce."
+      "A voice-enabled election assistant designed to make voting information easier to access through spoken interaction.",
+    stack: ["Python", "Speech Recognition", "Text to Speech", "NLP", "Accessibility"],
+    features: ["Voice commands", "Spoken responses", "Election guidance", "Accessible interaction"],
+    challenge: "Turned election information into a clear conversational experience for users with different accessibility needs.",
+    outcome: "Built an inclusive assistant that simplifies access to essential voting and election information."
   }
 ];
 
@@ -254,8 +272,39 @@ export const timeline = [
 ];
 
 export const certifications = [
-  { title: "Machine Learning Specialization", issuer: "DeepLearning.AI / Coursera", icon: BrainCircuit },
-  { title: "Full Stack Web Development", issuer: "Project-based certification", icon: Code2 },
-  { title: "Cloud & DevOps Foundations", issuer: "Linux, CI/CD, Vercel", icon: Terminal },
-  { title: "Research Methods in AI", issuer: "Academic coursework", icon: Sparkles }
+  {
+    title: "Introduction to Technical Writing",
+    issuer: "Board Infinity",
+    icon: FilePenLine
+  },
+  {
+    title: "Networking Foundations: Networking Basics",
+    issuer: "Kevin Wallace",
+    icon: Network
+  },
+  {
+    title: "Learning Regular Expressions",
+    issuer: "LinkedIn Learning",
+    icon: Braces
+  },
+  {
+    title: "Cloud Computing Basics (Cloud 101)",
+    issuer: "LearnQuest · Coursera",
+    icon: Cloud
+  },
+  {
+    title: "Computer Networks Course: Master Computer Networking",
+    issuer: "Scaler",
+    icon: Network
+  },
+  {
+    title: "Algorithms on Graphs",
+    issuer: "University of California San Diego",
+    icon: Route
+  },
+  {
+    title: "Software Testing for Developers",
+    issuer: "Codio",
+    icon: Bug
+  }
 ];

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="AI multi-hazard monitoring project preview">
+  <rect width="1200" height="675" fill="#07111f"/>
+  <rect x="120" y="90" width="960" height="495" rx="30" fill="#0b1627" stroke="#22354f" stroke-width="3"/>
+  <path d="M160 500 C285 455 332 350 455 382 C575 414 614 208 746 252 C852 287 900 190 1040 160" fill="none" stroke="#22d3ee" stroke-width="10" stroke-linecap="round"/>
+  <path d="M160 528 C300 490 370 470 480 486 C625 508 670 380 800 412 C900 438 955 350 1040 330" fill="none" stroke="#f59e0b" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#0f2336" stroke="#2d4663" stroke-width="2">
+    <rect x="170" y="135" width="220" height="105" rx="16"/>
+    <rect x="420" y="135" width="220" height="105" rx="16"/>
+    <rect x="670" y="135" width="220" height="105" rx="16"/>
+  </g>
+  <circle cx="215" cy="187" r="17" fill="#22d3ee"/>
+  <circle cx="465" cy="187" r="17" fill="#f59e0b"/>
+  <circle cx="715" cy="187" r="17" fill="#ef4444"/>
+  <g fill="#cbd5e1">
+    <rect x="248" y="174" width="105" height="12" rx="6"/>
+    <rect x="248" y="198" width="70" height="9" rx="5" opacity=".45"/>
+    <rect x="498" y="174" width="105" height="12" rx="6"/>
+    <rect x="498" y="198" width="70" height="9" rx="5" opacity=".45"/>
+    <rect x="748" y="174" width="105" height="12" rx="6"/>
+    <rect x="748" y="198" width="70" height="9" rx="5" opacity=".45"/>
+  </g>
+  <path d="M965 142 l48 82 h-96z" fill="#f59e0b"/>
+  <rect x="961" y="166" width="8" height="31" rx="4" fill="#07111f"/>
+  <circle cx="965" cy="209" r="5" fill="#07111f"/>
+</svg>

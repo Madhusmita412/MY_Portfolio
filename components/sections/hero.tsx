@@ -6,6 +6,7 @@ import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip";
 import { siteConfig, socials } from "@/lib/site";
+import { cn } from "@/lib/utils";
 
 const roles = ["AI/ML Engineer", "Full Stack Developer", "Research Engineer"];
 
@@ -67,7 +68,10 @@ export function Hero() {
                       href={social.href}
                       target={social.href.startsWith("mailto:") ? undefined : "_blank"}
                       rel="noreferrer"
-                      className="grid h-11 w-11 place-items-center rounded-md border bg-background/50 transition hover:border-primary hover:text-primary"
+                      className={cn(
+                        "grid h-12 w-12 place-items-center rounded-xl border backdrop-blur transition duration-300 hover:-translate-y-1 hover:scale-105 hover:shadow-lg",
+                        social.className
+                      )}
                       aria-label={social.label}
                     >
                       <social.icon className="h-5 w-5" />

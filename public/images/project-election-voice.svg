@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Election voice assistance project preview">
+  <rect width="1200" height="675" fill="#07111f"/>
+  <rect x="150" y="90" width="900" height="495" rx="32" fill="#0b1627" stroke="#22354f" stroke-width="3"/>
+  <rect x="230" y="150" width="350" height="365" rx="24" fill="#0f2336"/>
+  <rect x="640" y="175" width="330" height="76" rx="18" fill="#123149"/>
+  <rect x="640" y="285" width="270" height="76" rx="18" fill="#123149"/>
+  <rect x="640" y="395" width="300" height="76" rx="18" fill="#123149"/>
+  <rect x="335" y="210" width="140" height="195" rx="70" fill="#22d3ee"/>
+  <rect x="382" y="405" width="46" height="58" rx="12" fill="#22d3ee"/>
+  <path d="M305 350c0 58 45 105 100 105s100-47 100-105" fill="none" stroke="#dbeafe" stroke-width="14" stroke-linecap="round"/>
+  <path d="M405 462v35M350 497h110" fill="none" stroke="#dbeafe" stroke-width="14" stroke-linecap="round"/>
+  <g fill="#f59e0b">
+    <rect x="675" y="202" width="14" height="22" rx="7"/>
+    <rect x="701" y="193" width="14" height="40" rx="7"/>
+    <rect x="727" y="185" width="14" height="56" rx="7"/>
+    <rect x="753" y="197" width="14" height="32" rx="7"/>
+    <rect x="675" y="312" width="14" height="22" rx="7"/>
+    <rect x="701" y="303" width="14" height="40" rx="7"/>
+    <rect x="727" y="312" width="14" height="22" rx="7"/>
+    <rect x="675" y="422" width="14" height="22" rx="7"/>
+    <rect x="701" y="410" width="14" height="46" rx="7"/>
+    <rect x="727" y="418" width="14" height="30" rx="7"/>
+    <rect x="753" y="405" width="14" height="56" rx="7"/>
+  </g>
+  <g fill="#64748b">
+    <rect x="790" y="204" width="130" height="14" rx="7"/>
+    <rect x="770" y="314" width="95" height="14" rx="7"/>
+    <rect x="790" y="424" width="100" height="14" rx="7"/>
+  </g>
+</svg>
